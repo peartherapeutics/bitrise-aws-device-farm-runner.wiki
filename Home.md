@@ -11,6 +11,17 @@
 1. Decide if you will be testing on iOS, Android, or both. Select the appropriate option for the `Platform` input and complete the additional required inputs (IPA/APK path, etc.) based on your platform selection.
 1. Decide if you want your build to wait for the test run to complete. If you choose to wait, the step will fail if the test run fails, though this may significantly increase your build time. Also (for now, anyway) if you enable waiting for results and are testing on Android and iOS, the Android run will not be started until the iOS run is finished. If you don't wait, both runs will be started in parallel and the step will finish if the runs are started successfully.
 
+## Required Permissions
+
+The AWS user needs to have these permissions to operate correctly:
+
+- `devicefarm:CreateUpload`
+- `devicefarm:GetUpload`
+- `devicefarm:GetRun`
+- `devicefarm:GetUpload`
+- `devicefarm:ListUploads`
+- `devicefarm:ScheduleRun`
+
 # Contributing
 I welcome improvements to this step and its documentation. However, please keep in mind that I cannot take any PRs that break our workflow, so please make sure changes you make are backwards-compatible with the existing two-step workflow.
 
