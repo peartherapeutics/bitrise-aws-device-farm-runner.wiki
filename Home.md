@@ -9,3 +9,9 @@
 1. Look through the descriptions for the other required inputs for this step. They should all have information and documentation references on where to obtain them.
    * To obtain certain information such as the ARN identifiers for various entities I recommend installing the [AWS Command Line Interface](https://aws.amazon.com/cli/). Please see their documentation for setup and usage instructions.
 1. Decide if you will be testing on iOS, Android, or both. Select the appropriate option for the `Platform` input and complete the additional required inputs (IPA/APK path, etc.) based on your platform selection.
+1. Decide if you want your build to wait for the test run to complete. If you choose to wait, the step will fail if the test run fails, though this may significantly increase your build time. Also (for now, anyway) if you enable waiting for results and are testing on Android and iOS, the Android run will not be started until the iOS run is finished. If you don't wait, both runs will be started in parallel and the step will finish if the runs are started successfully.
+
+# Contributing
+I welcome improvements to this step and its documentation. However, please keep in mind that I cannot take any PRs that break our workflow, so please make sure changes you make are backwards-compatible with the existing two-step workflow.
+
+By contributing, you agree to release your code under [the MIT license](https://github.com/peartherapeutics/bitrise-aws-device-farm-runner/blob/master/LICENSE).
